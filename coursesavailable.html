@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses Available</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background-color: #f0f4f8;
+        }
+
+        /* Heading */
+        header {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Grid container for 4 iframes */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 10px;
+            padding: 10px;
+            height: calc(100vh - 70px); /* Full height minus header */
+            box-sizing: border-box;
+        }
+
+        /* Iframes */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Heading -->
+    <header>Courses Available</header>
+
+    <!-- 2x2 Grid of Courses -->
+    <div class="grid-container">
+        <iframe src="innerframe1.html" title="MCA"></iframe>
+        <iframe src="innerframe2.html" title="BCA"></iframe>
+        <iframe src="innerframe3.html" title="MBA"></iframe>
+        <iframe src="innerframe4.html" title="B.Tech"></iframe>
+    </div>
+
+</body>
+</html>

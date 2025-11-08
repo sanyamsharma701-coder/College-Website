@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GOVT. COLLEGE UNA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #F5F5F5;
+      color: #333;
+    }
+
+    header {
+      background-color: #123b6a;
+      color: white;
+      display: flex;    
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+    }
+
+    .header-center {
+      text-align: center;
+    }
+
+    .header-center img {
+      display: block;
+      margin: 0 auto;
+    }
+
+    nav {
+      background-color: #F5F5F5;
+      text-align: center;
+      padding: 12px;
+      font-size: 18px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #002B5B;
+      font-weight: bold;
+      margin: 0 15px;
+    }
+
+    nav a:hover {
+      color: darkred;
+    }
+
+    h2 {
+      color: #002B5B;
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    table {
+      border-collapse: collapse;
+      margin: 20px auto;
+      width: 80%;
+      background: white;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #002B5B;
+      text-align: center;
+    }
+
+    ul {
+      text-align: left;
+      padding: 15px 30px;
+    }
+
+    footer {
+      background-color: #002B5B;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 30px;
+    }
+
+    hr {
+      border: none;
+      height: 2px;
+      background: #002B5B;
+      width: 80%;
+      margin: 30px auto;
+    }
+
+    /* 🔹 Hover effect only for gallery images inside tables */
+    table img {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border-radius: 6px;
+    }
+
+    table img:hover {
+      transform: scale(1.50);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+      z-index: 2;
+      position: relative;
+    }
+
+    /* 🚫 No hover effect for header images */
+    header img {
+      transition: none;
+      transform: none;
+      box-shadow: none;
+      cursor: default;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header with transparent Admission Open images -->
+  <header>
+    <!-- Left Admission Open -->
+    <img src="admissionnewone.png" alt="Admission Open" width="180" height="120">
+    
+    <!-- Center College Logo + Name -->
+    <div class="header-center">
+      <img src="pgcollegenewlogo.png" alt="Government College Una Logo" width="900" height="200">
+    </div>
+    
+    <!-- Right Admission Open -->
+    <img src="admissionnewone.png" alt="Admission Open" width="180" height="120">
+  </header>
+
+  <!-- Photo Gallery -->
+  <div style="text-align:center; margin: 20px 0;">
+    <table>
+      <tr>
+        <td><img src="pg college 2.jpeg" alt="Main College Building" width="212" height="150"></td>
+        <td><img src="pg college 3.jpeg" alt="Library Building" width="212" height="150"></td>
+        <td><img src="pg college 5.jpeg" alt="Arts Block" width="212" height="150"></td>
+        <td><img src="college 6.jpg" alt="Hostel" width="212" height="150"></td>
+        <td><img src="college 7.jpg" alt="Auditorium" width="212" height="150"></td>
+        <td><img src="college 8.jpg" alt="Playground" width="212" height="150"></td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="aboutcollege.html">About Us</a>
+    <a href="admission.html">Admissions</a>
+    <a href="coursesavailable.html">Courses Available</a>
+    <a href="Registrationform.html" style="color: darkred;">Student Registration</a>
+    <a href="studentdata.html">Students Data</a>
+  </nav>
+  <hr>
+
+  <!-- Achievements -->
+  <h2>Achievements</h2>
+  <table>
+    <tr>
+      <td>
+        <ul>
+          <li>National Level Sports Achievements: Our college has consistently excelled in national competitions.</li>
+          <li>Academic Excellence: Many students secure top university ranks every year.</li>
+          <li>Research Contributions: Faculty and students publish in reputed journals.</li>
+          <li>Community Service: Active involvement in social service initiatives.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+  <hr>
+
+  <!-- Programs -->
+  <h2>Programs Offered</h2>
+  <table>
+    <tr>
+      <th>Undergraduate Programs</th>
+      <th>Postgraduate Programs</th>
+    </tr>
+    <tr><td>Bachelor of Arts (B.A)</td><td>Master of Arts (M.A)</td></tr>
+    <tr><td>Bachelor of Science (B.Sc)</td><td>Master of Science (M.Sc)</td></tr>
+    <tr><td>Bachelor of Commerce (B.Com)</td><td>Master of Commerce (M.Com)</td></tr>
+  </table>
+  <hr>
+
+  <!-- Events -->
+  <h2>Upcoming Events</h2>
+  <table>
+    <tr><th>Date</th><th>Event</th></tr>
+    <tr><td>5th Sept</td><td>Teachers' Day Celebration</td></tr>
+    <tr><td>15th Oct</td><td>Annual Tech Fest</td></tr>
+  </table>
+  <hr>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 GOVT. COLLEGE UNA | Contact: info@govtcollegeuna.edu
+  </footer>
+
+</body>
+</html>
